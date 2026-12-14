@@ -1,0 +1,43 @@
+name: Book a Fixed-Price Micro-Project ($35-$100 USD)
+description: Request a fast-turnaround quote for Excel/CSV automation, Next.js/Web bug fixes, Python scripts, MCP/AI tools, or code security audits.
+title: "[Service Request] "
+labels: ["service-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe your task below and I will reply with a concrete 3-step technical plan and exact fixed quote before we start (50/50 milestone via PayPal or VietQR MB Bank).
+  - type: dropdown
+    id: service_type
+    attributes:
+      label: Service Category
+      options:
+        - "Excel / CSV Cleaning & Python Data Automation ($35-$60)"
+        - "Next.js / React / TypeScript / Web Bug Fix ($50-$90)"
+        - "Python Script / Scraper / AI & MCP Integration ($60-$100)"
+        - "Code Security Audit & Hardening ($50-$100)"
+        - "Other Custom Scoped Task"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Task Description & Expected Outcome
+      description: Share repo/site link (if public), error logs, sample data format, and what "done" looks like.
+      placeholder: "Example: Fix broken UTF-8 encoding and deduplicate 15,000-row CSV export, or fix Stripe webhook 400 error in Next.js API route..."
+    validations:
+      required: true
+  - type: input
+    id: budget
+    attributes:
+      label: Target Budget & Deadline
+      placeholder: "e.g., $60 USD via PayPal, needed within 48 hours"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred Contact (Optional — email / Telegram / Reddit)
+      placeholder: "Leave blank to coordinate directly in this GitHub issue"
+    validations:
+      required: false
